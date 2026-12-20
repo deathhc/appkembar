@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 color roles (light) -->
+    <color name="md_primary">#5B4BFF</color>
+    <color name="md_on_primary">#FFFFFF</color>
+    <color name="md_primary_container">#E6E1FF</color>
+    <color name="md_on_primary_container">#17086B</color>
+    <color name="md_secondary">#FF6B4A</color>
+    <color name="md_on_secondary">#FFFFFF</color>
+    <color name="md_secondary_container">#FFE1D9</color>
+    <color name="md_on_secondary_container">#3D0F05</color>
+    <color name="md_tertiary">#0E9F90</color>
+    <color name="md_on_tertiary">#FFFFFF</color>
+    <color name="md_tertiary_container">#C6F4EE</color>
+    <color name="md_on_tertiary_container">#002F2A</color>
+    <color name="md_surface">#FFFFFF</color>
+    <color name="md_on_surface">#1A1730</color>
+    <color name="md_surface_variant">#EFEDF7</color>
+    <color name="md_on_surface_variant">#6A6784</color>
+    <color name="md_outline">#B9B5CE</color>
+    <color name="md_outline_variant">#E5E2F0</color>
+    <color name="md_surface_container_lowest">#FFFFFF</color>
+    <color name="md_surface_container_low">#FAF9FE</color>
+    <color name="md_surface_container">#F4F2FB</color>
+    <color name="md_surface_container_high">#EEECF8</color>
+    <color name="md_surface_container_highest">#E8E5F3</color>
+    <color name="md_background">#F6F5FB</color>
+    <color name="md_on_background">#1A1730</color>
+    <color name="md_error">#D93025</color>
+    <color name="md_on_error">#FFFFFF</color>
+    <color name="md_error_container">#FFE3E0</color>
+    <color name="md_on_error_container">#410E0B</color>
+
+    <!-- App surfaces -->
+    <color name="bg_app">#F6F5FB</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="stroke_card">#ECE9F5</color>
+    <color name="text_primary">#1A1730</color>
+    <color name="text_secondary">#6A6784</color>
+    <color name="text_tertiary">#9A97AE</color>
+    <color name="info_card_bg">#F3F1FB</color>
+
+    <!-- Status pills -->
+    <color name="status_ok_bg">#DDF5F0</color>
+    <color name="status_ok_fg">#0B7A6E</color>
+    <color name="status_warn_bg">#FFF0D2</color>
+    <color name="status_warn_fg">#956000</color>
+    <color name="status_err_bg">#FFE3E0</color>
+    <color name="status_err_fg">#B3261E</color>
+    <color name="status_muted_bg">#ECEAF4</color>
+    <color name="status_muted_fg">#6A6784</color>
+
+    <!-- Hero gradient -->
+    <color name="hero_start">#4B3AF0</color>
+    <color name="hero_end">#8C5BFF</color>
+
+    <!-- Launcher -->
+    <color name="ic_launcher_bg">#5B4BFF</color>
+    <color name="ic_launcher_glyph">#FF6B4A</color>
+
+    <!-- Misc -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>

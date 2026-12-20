@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AppKembar</string>
+
+    <!-- Tabs -->
+    <string name="tab_apps">Aplikasi</string>
+    <string name="tab_clones">Kembaran</string>
+
+    <!-- Hero -->
+    <string name="hero_brand">APPKEMBAR</string>
+    <string name="hero_title">Bikin kembaran aplikasi favoritmu.</string>
+    <string name="hero_subtitle">Data terpisah, bisa dibuka bersamaan.</string>
+    <string name="hero_stat_apps">%1$d aplikasi</string>
+    <string name="hero_stat_clones">%1$d kembaran</string>
+    <string name="hero_info_cd">Tentang AppKembar</string>
+
+    <!-- Apps tab -->
+    <string name="search_hint">Cari aplikasi</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_not_cloned">Belum dikembar</string>
+    <string name="filter_cloned">Sudah dikembar</string>
+    <string name="list_section_title">Pilih aplikasi</string>
+    <string name="list_count">%1$d aplikasi</string>
+    <string name="loading_apps">Memindai aplikasi…</string>
+    <string name="empty_search_title">Tidak ditemukan</string>
+    <string name="empty_search_desc">Coba kata kunci lain atau ubah filter.</string>
+    <string name="empty_apps_title">Belum ada aplikasi</string>
+    <string name="empty_apps_desc">Tidak ada aplikasi yang bisa dikembarkan di perangkat ini.</string>
+    <string name="btn_clone">Kembar</string>
+    <string name="btn_clone_cd">Buat kembaran %1$s</string>
+    <string name="badge_clone_count">×%1$d</string>
+    <string name="app_meta">v%1$s • %2$s</string>
+    <string name="app_meta_splits">v%1$s • %2$s • %3$d split</string>
+    <string name="apps_scan_failed">Gagal memindai aplikasi: %1$s</string>
+
+    <!-- Clone sheet -->
+    <string name="sheet_title">Buat Kembaran</string>
+    <string name="sheet_label_hint">Nama kembaran</string>
+    <string name="sheet_label_helper">Nama ini yang tampil di layar utama.</string>
+    <string name="sheet_label_error_empty">Nama tidak boleh kosong</string>
+    <string name="sheet_label_error_long">Maksimal 48 karakter</string>
+    <string name="sheet_label_error_same">Nama kembaran harus berbeda dari nama asli</string>
+    <string name="sheet_pkg_original">Paket asli</string>
+    <string name="sheet_pkg_clone">Paket kembaran</string>
+    <string name="sheet_size">Ukuran</string>
+    <string name="sheet_type">Bentuk APK</string>
+    <string name="sheet_type_single">APK tunggal</string>
+    <string name="sheet_type_split">Bundle • %1$d split</string>
+    <string name="sheet_note">Kembaran ditandatangani ulang dan punya data sendiri. Login yang mengecek sidik aplikasi (mis. Google Sign-In) bisa gagal.</string>
+    <string name="sheet_action">Buat Kembaran</string>
+    <string name="sheet_action_working">Memproses…</string>
+    <string name="sheet_error_generic">Gagal membuat kembaran: %1$s</string>
+    <string name="sheet_created_installing">Kembaran dibuat. Konfirmasi pemasangan…</string>
+    <string name="sheet_created_need_permission">Kembaran dibuat. Izinkan AppKembar memasang aplikasi, lalu kembali.</string>
+
+    <!-- Clone stages -->
+    <string name="stage_prepare">Menyiapkan berkas…</string>
+    <string name="stage_rewrite">Menulis ulang manifest…</string>
+    <string name="stage_sign">Menandatangani APK…</string>
+    <string name="stage_save">Menyimpan…</string>
+
+    <!-- Clones tab -->
+    <string name="clones_title">Kembaran Saya</string>
+    <string name="clones_subtitle">%1$d terpasang • %2$d dibuat</string>
+    <string name="clones_empty_title">Belum ada kembaran</string>
+    <string name="clones_empty_desc">Pilih aplikasi di tab Aplikasi, lalu ketuk Kembar untuk membuat salinan dengan nama dan data sendiri.</string>
+    <string name="clones_empty_cta">Pilih Aplikasi</string>
+    <string name="clones_tip_title">Tips</string>
+    <string name="clones_tip_body">Kembaran punya ruang datanya sendiri, jadi bisa login dengan akun berbeda. Jika Play Protect muncul saat memasang, pilih “More details” → “Install anyway”.</string>
+    <string name="status_installed">Terpasang</string>
+    <string name="status_not_installed">Belum terpasang</string>
+    <string name="status_failed">Gagal dipasang</string>
+    <string name="status_missing">Berkas clone hilang</string>
+    <string name="btn_open">Buka</string>
+    <string name="btn_install">Pasang</string>
+    <string name="btn_delete_cd">Hapus %1$s</string>
+    <string name="delete_title">Hapus kembaran?</string>
+    <string name="delete_message">%1$s akan di-uninstall dari perangkat (jika terpasang) dan berkas clone-nya dihapus.</string>
+    <string name="delete_yes">Hapus</string>
+    <string name="delete_no">Batal</string>
+    <string name="clone_meta">v%1$s • dibuat %2$s</string>
+    <string name="clone_number">Kembar #%1$d</string>
+
+    <!-- Install / uninstall messages -->
+    <string name="msg_install_done">Terpasang: %1$s</string>
+    <string name="msg_install_cancelled">Pemasangan dibatalkan.</string>
+    <string name="msg_install_failed">Gagal memasang: %1$s</string>
+    <string name="msg_install_started">Melanjutkan pemasangan %1$s…</string>
+    <string name="msg_install_permission">Izinkan AppKembar memasang aplikasi, lalu kembali ke sini.</string>
+    <string name="msg_uninstall_done">Kembaran dihapus dari perangkat.</string>
+    <string name="msg_uninstall_cancelled">Penghapusan aplikasi dibatalkan.</string>
+    <string name="msg_uninstall_failed">Gagal menghapus: %1$s</string>
+    <string name="msg_launch_failed">Tidak bisa membuka %1$s.</string>
+    <string name="msg_clone_files_missing">Berkas clone tidak ditemukan. Hapus lalu buat ulang.</string>
+    <string name="msg_install_in_progress">Sedang memasang %1$s…</string>
+    <string name="msg_clone_deleted">Kembaran dihapus.</string>
+    <string name="snack_open">Buka</string>
+
+    <!-- Install error explanations -->
+    <string name="err_conflicting_provider">Ada komponen yang bentrok dengan aplikasi lain (provider). Coba hapus kembaran lain dari aplikasi yang sama.</string>
+    <string name="err_invalid_apk">APK hasil clone ditolak sistem. Aplikasi ini mungkin memakai proteksi khusus.</string>
+    <string name="err_insufficient_storage">Penyimpanan tidak cukup.</string>
+    <string name="err_update_incompatible">Tidak bisa memperbarui versi yang terpasang. Uninstall dulu kembaran lama.</string>
+    <string name="err_duplicate_permission">Definisi izin bentrok dengan aplikasi lain.</string>
+    <string name="err_shared_user">Aplikasi memakai sharedUserId yang tidak kompatibel.</string>
+    <string name="err_unknown">Kesalahan tidak diketahui.</string>
+
+    <!-- About dialog -->
+    <string name="about_title">Tentang AppKembar</string>
+    <string name="about_intro">AppKembar membuat salinan aplikasi yang terpasang dengan nama paket baru, nama sendiri, dan tanda tangan sendiri. Kembaran berjalan sebagai aplikasi mandiri dengan data terpisah, jadi bisa dibuka bersamaan dengan aplikasi aslinya.</string>
+    <string name="about_how_title">Cara pakai</string>
+    <string name="about_how_body">1. Pilih aplikasi di tab Aplikasi lalu ketuk Kembar.\n2. Beri nama, lalu ketuk Buat Kembaran.\n3. Konfirmasi pemasangan di dialog sistem.\n4. Buka dari tab Kembaran atau dari layar utama.</string>
+    <string name="about_notes_title">Yang perlu diketahui</string>
+    <string name="about_notes_body">• Izin “Instal aplikasi tak dikenal” diperlukan untuk memasang hasil clone.\n• Di sebagian HP, Google Play Protect bisa muncul saat pemasangan. Ketuk “More details” lalu pilih “Install anyway” atau “Install without scanning”.\n• Kembaran ditandatangani ulang, jadi login yang memeriksa sidik aplikasi (mis. Google Sign-In) bisa gagal.\n• Pembaruan aplikasi asli tidak otomatis masuk ke kembaran.\n• Aplikasi dengan proteksi khusus (anti-clone, PairIP) atau sharedUserId tertentu mungkin tidak bisa dikembar.\n• Semua proses berjalan di perangkat — tanpa root, tanpa server.</string>
+    <string name="about_close">Tutup</string>
+    <string name="about_version">Versi %1$s</string>
+
+    <!-- Auto-update -->
+    <string name="btn_check_update">Cek Pembaruan</string>
+    <string name="hero_update_cd">Cek Pembaruan</string>
+    <string name="update_checking">Memeriksa pembaruan…</string>
+    <string name="update_up_to_date">Sudah versi terbaru (v%1$s).</string>
+    <string name="update_check_failed">Gagal memeriksa pembaruan: %1$s</string>
+    <string name="update_title">Pembaruan Tersedia</string>
+    <string name="update_version_transition">v%1$s → v%2$s</string>
+    <string name="update_changelog_title">Yang baru di versi ini</string>
+    <string name="update_download_install">Unduh &amp; Pasang</string>
+    <string name="update_downloading_btn">Mengunduh…</string>
+    <string name="update_downloading_prepare">Menyiapkan unduhan…</string>
+    <string name="update_downloading_progress">%1$d%% • %2$s / %3$s</string>
+    <string name="update_downloading_unknown_total">Mengunduh… %1$s</string>
+    <string name="update_download_done">Unduhan selesai. Siap dipasang.</string>
+    <string name="update_download_failed">Gagal mengunduh pembaruan: %1$s</string>
+    <string name="update_install_failed">Gagal membuka pemasang: %1$s</string>
+    <string name="update_install_now">Pasang Sekarang</string>
+    <string name="update_retry">Coba Lagi</string>
+    <string name="update_open_browser">Browser</string>
+    <string name="update_later">Nanti</string>
+    <string name="update_permission_needed">Izinkan AppKembar memasang aplikasi dari sumber ini, lalu ketuk Pasang Sekarang.</string>
+    <string name="update_open_permission">Buka Izin</string>
+</resources>

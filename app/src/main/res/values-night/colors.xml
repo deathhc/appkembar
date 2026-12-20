@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 color roles (dark) -->
+    <color name="md_primary">#B9AEFF</color>
+    <color name="md_on_primary">#24128F</color>
+    <color name="md_primary_container">#3E30B0</color>
+    <color name="md_on_primary_container">#E6E1FF</color>
+    <color name="md_secondary">#FFB39F</color>
+    <color name="md_on_secondary">#5A1E0F</color>
+    <color name="md_secondary_container">#4A2519</color>
+    <color name="md_on_secondary_container">#FFDAD0</color>
+    <color name="md_tertiary">#62D9C8</color>
+    <color name="md_on_tertiary">#003730</color>
+    <color name="md_tertiary_container">#0A4C44</color>
+    <color name="md_on_tertiary_container">#BFF3EB</color>
+    <color name="md_surface">#14121F</color>
+    <color name="md_on_surface">#EAE7F6</color>
+    <color name="md_surface_variant">#272338</color>
+    <color name="md_on_surface_variant">#ABA7C2</color>
+    <color name="md_outline">#767290</color>
+    <color name="md_outline_variant">#302D45</color>
+    <color name="md_surface_container_lowest">#0F0D19</color>
+    <color name="md_surface_container_low">#191627</color>
+    <color name="md_surface_container">#1E1B2D</color>
+    <color name="md_surface_container_high">#262236</color>
+    <color name="md_surface_container_highest">#2E2A40</color>
+    <color name="md_background">#0E0C18</color>
+    <color name="md_on_background">#EAE7F6</color>
+    <color name="md_error">#FFB4AB</color>
+    <color name="md_on_error">#690005</color>
+    <color name="md_error_container">#5A1A16</color>
+    <color name="md_on_error_container">#FFDAD6</color>
+
+    <!-- App surfaces -->
+    <color name="bg_app">#0E0C18</color>
+    <color name="bg_card">#191627</color>
+    <color name="stroke_card">#2A2640</color>
+    <color name="text_primary">#EAE7F6</color>
+    <color name="text_secondary">#ABA7C2</color>
+    <color name="text_tertiary">#7D7997</color>
+    <color name="info_card_bg">#221F33</color>
+
+    <!-- Status pills -->
+    <color name="status_ok_bg">#0E3B36</color>
+    <color name="status_ok_fg">#6FDCCB</color>
+    <color name="status_warn_bg">#43320D</color>
+    <color name="status_warn_fg">#FFD27A</color>
+    <color name="status_err_bg">#4A1D1A</color>
+    <color name="status_err_fg">#FFB4AB</color>
+    <color name="status_muted_bg">#262338</color>
+    <color name="status_muted_fg">#ABA7C2</color>
+
+    <!-- Hero gradient -->
+    <color name="hero_start">#3B2CD6</color>
+    <color name="hero_end">#6D45E8</color>
+</resources>
